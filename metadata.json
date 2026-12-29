@@ -1,0 +1,6 @@
+{
+  "name": "United States Merchant Marine Academy",
+  "description": "Official web application for the United States Merchant Marine Academy at Kings Point, New York — featuring Admissions, Academics, Sea Year, Regimental Life, Athletics, Waterfront, and Newsroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
